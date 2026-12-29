@@ -9,7 +9,11 @@ This example will receive one MAVLink message and send one MAVLink message.
 Building
 ========
 
+Clone the repository with its MAVLink submodule to get `common/mavlink.h`.
+The source ZIP omits the submodule, and `git init` cannot restore it.
+
 ```
+$ git clone --recurse-submodules https://github.com/mavlink/c_uart_interface_example.git
 $ cd c_uart_interface_example/
 $ make
 ```
